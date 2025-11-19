@@ -1,3 +1,9 @@
-** GIT HUB DATABASE FOR CLASSES **
+# GIT HUB DATABASE FOR CLASSES 
 ---
-# LEK 5
+# Master Branch
+
+---
+# Defenition
+
+This branch and is a master branch and have some other branch for managing all SQL files that creating in class room.
+
